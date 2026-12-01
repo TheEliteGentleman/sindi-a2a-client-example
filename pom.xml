@@ -54,7 +54,7 @@
 				<version>3.0.3</version>
 			</dependency>
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.ai.a2a</groupId>
 				<artifactId>sindi-ai-a2a-client</artifactId>
 				<version>${project.version}</version>
 			</dependency>
@@ -75,7 +75,7 @@
 			<artifactId>yasson</artifactId>
 		</dependency>
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.ai.a2a</groupId>
 			<artifactId>sindi-ai-a2a-client</artifactId>
 		</dependency>
 	</dependencies>
